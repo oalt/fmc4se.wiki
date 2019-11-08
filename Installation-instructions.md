@@ -12,4 +12,4 @@ To install the FMC4SE plugin and EA extension perform the following steps:
 * Open an existing model or create a new one
 * Import the MDG technology file (Resources Window)
 
-Now your EA is ready to use FMC4SE in the modeling.
+Now your EA is ready to use FMC4SE for the modeling.
