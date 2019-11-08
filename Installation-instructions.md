@@ -3,7 +3,7 @@ To use FMC4SE a Sparx Systems Enterprise Architect (EA) license and installation
 
 # Installation
 The FMC4SE installation file is provided as a MS Windows installer file (.msi-file). 
-The latest version is always available as a GitHub release: https://github.com/oalt/fmc4se/releases
+The latest version is always available as a GitHub release: https://github.com/oalt/fmc4se/releases/latest
 
 To install the FMC4SE plugin and EA extension perform the following steps:
 * Install the .msi file (administrator rights required)
